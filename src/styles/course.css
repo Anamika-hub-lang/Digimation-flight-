@@ -499,16 +499,17 @@
 .course-cert__img {
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 .course-cert__img img {
-  max-width: 100%;
-  width: min(100%, 480px);
+  display: block;
+  width: min(100%, 560px);
   height: auto;
+  aspect-ratio: 1024 / 723;
   object-fit: contain;
   border-radius: 8px;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
-  transform: rotate(2deg);
 }
 
 /* Testimonials */
@@ -737,7 +738,7 @@
   }
 
   .course-cert__img img {
-    transform: none;
+    width: min(100%, 100%);
   }
 }
 
