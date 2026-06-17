@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" fill="none">
+  <!-- Crowd silhouettes -->
+  <g opacity="0.15">
+    <ellipse cx="80" cy="340" rx="30" ry="8" fill="#888"/>
+    <circle cx="80" cy="300" r="22" fill="#aaa"/>
+    <rect x="62" y="320" width="36" height="50" rx="8" fill="#aaa"/>
+    <ellipse cx="160" cy="350" rx="28" ry="7" fill="#888"/>
+    <circle cx="160" cy="312" r="20" fill="#aaa"/>
+    <rect x="144" y="330" width="32" height="45" rx="7" fill="#aaa"/>
+    <ellipse cx="380" cy="345" rx="30" ry="8" fill="#888"/>
+    <circle cx="380" cy="305" r="22" fill="#aaa"/>
+    <rect x="362" y="325" width="36" height="50" rx="8" fill="#aaa"/>
+    <ellipse cx="440" cy="355" rx="26" ry="7" fill="#888"/>
+    <circle cx="440" cy="318" r="19" fill="#aaa"/>
+    <rect x="425" y="336" width="30" height="42" rx="7" fill="#aaa"/>
+  </g>
+  <!-- Main character -->
+  <ellipse cx="250" cy="390" rx="70" ry="14" fill="#e8e8e8"/>
+  <path d="M210 220 Q250 175 290 220 L298 340 Q250 360 202 340 Z" fill="#ffc800"/>
+  <path d="M220 340 L215 390 M280 340 L285 390" stroke="#1a1a2e" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="250" cy="175" r="50" fill="#c68642"/>
+  <path d="M205 158 Q250 115 295 158 L288 195 Q250 170 212 195 Z" fill="#5c3d2e"/>
+  <!-- Megaphone -->
+  <path d="M310 195 L420 155 L420 235 L310 195 Z" fill="#50c878"/>
+  <path d="M300 185 L310 195 L310 205 L300 215 Z" fill="#3da862"/>
+  <ellipse cx="420" cy="195" rx="8" ry="40" fill="#3da862"/>
+  <!-- Sound waves -->
+  <path d="M430 170 Q450 195 430 220" stroke="#50c878" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M440 160 Q465 195 440 230" stroke="#50c878" stroke-width="2.5" fill="none" opacity="0.4"/>
+  <path d="M450 150 Q480 195 450 240" stroke="#50c878" stroke-width="2" fill="none" opacity="0.25"/>
+</svg>

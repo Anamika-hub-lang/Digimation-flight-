@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" fill="none">
+  <rect width="520" height="400" rx="20" fill="#f8f7ff"/>
+  <!-- Team circle -->
+  <circle cx="260" cy="200" r="120" fill="#e8f4fc" opacity="0.6"/>
+  <g transform="translate(130,120)">
+    <circle cx="40" cy="40" r="32" fill="#c68642"/>
+    <path d="M15 30 Q40 8 65 30 L62 52 Q40 38 18 52 Z" fill="#2d1f14"/>
+    <ellipse cx="40" cy="95" rx="28" ry="35" fill="#ffc800"/>
+  </g>
+  <g transform="translate(220,90)">
+    <circle cx="40" cy="40" r="34" fill="#f1c27d"/>
+    <path d="M12 28 Q40 5 68 28 L64 52 Q40 36 16 52 Z" fill="#3d2314"/>
+    <ellipse cx="40" cy="98" rx="30" ry="38" fill="#4a90d9"/>
+  </g>
+  <g transform="translate(310,120)">
+    <circle cx="40" cy="40" r="32" fill="#8d5524"/>
+    <path d="M15 30 Q40 8 65 30 L62 52 Q40 38 18 52 Z" fill="#1a1a2e"/>
+    <ellipse cx="40" cy="95" rx="28" ry="35" fill="#50c878"/>
+  </g>
+  <g transform="translate(175,230)">
+    <circle cx="35" cy="35" r="28" fill="#d4a574"/>
+    <path d="M14 24 Q35 6 56 24 L53 42 Q35 30 17 42 Z" fill="#2c1810"/>
+    <ellipse cx="35" cy="82" rx="24" ry="30" fill="#7b68ee"/>
+  </g>
+  <g transform="translate(285,230)">
+    <circle cx="35" cy="35" r="28" fill="#c68642"/>
+    <path d="M14 24 Q35 6 56 24 L53 42 Q35 30 17 42 Z" fill="#3d2314"/>
+    <ellipse cx="35" cy="82" rx="24" ry="30" fill="#e85d4a"/>
+  </g>
+  <!-- Connection lines -->
+  <path d="M170 175 L240 145 M330 155 L400 175 M200 280 L260 250 M320 250 L380 280" stroke="#ffc800" stroke-width="2" stroke-dasharray="6 4" opacity="0.6"/>
+  <!-- Chart growth -->
+  <rect x="60" y="320" width="400" height="60" rx="8" fill="#fff" stroke="#ebebeb"/>
+  <path d="M90 360 L150 330 L220 345 L290 300 L360 310 L420 280" stroke="#50c878" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="420" cy="280" r="6" fill="#50c878"/>
+</svg>

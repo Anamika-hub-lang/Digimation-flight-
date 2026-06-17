@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" fill="none">
+  <rect width="1200" height="500" fill="#1e2a3a"/>
+  <ellipse cx="600" cy="480" rx="500" ry="35" fill="#141c28" opacity="0.7"/>
+  <!-- Office window grid -->
+  <rect x="80" y="60" width="180" height="120" rx="8" fill="#2a3f5f" opacity="0.5"/>
+  <rect x="940" y="80" width="160" height="100" rx="8" fill="#2a3f5f" opacity="0.4"/>
+  <!-- Desk -->
+  <rect x="350" y="340" width="500" height="16" rx="4" fill="#3d4f63"/>
+  <rect x="380" y="356" width="8" height="80" fill="#3d4f63"/>
+  <rect x="812" y="356" width="8" height="80" fill="#3d4f63"/>
+  <!-- Laptop -->
+  <rect x="520" y="295" width="160" height="100" rx="6" fill="#4a5568"/>
+  <rect x="528" y="303" width="144" height="80" rx="3" fill="#63b3ed"/>
+  <rect x="580" y="395" width="40" height="4" rx="2" fill="#718096"/>
+  <!-- Person 1 -->
+  <g transform="translate(200,140)">
+    <ellipse cx="60" cy="280" rx="45" ry="10" fill="#141c28"/>
+    <path d="M35 160 Q60 125 85 160 L90 250 Q60 265 30 250 Z" fill="#ffc800"/>
+    <circle cx="60" cy="115" r="35" fill="#c68642"/>
+    <path d="M30 100 Q60 68 90 100 L86 125 Q60 108 34 125 Z" fill="#2d1f14"/>
+    <path d="M15 175 L5 230 M105 175 L115 230" stroke="#c68642" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <!-- Person 2 (center) -->
+  <g transform="translate(460,110)">
+    <ellipse cx="70" cy="300" rx="50" ry="11" fill="#141c28"/>
+    <path d="M40 175 Q70 135 100 175 L106 270 Q70 288 34 270 Z" fill="#4a90d9"/>
+    <circle cx="70" cy="140" r="40" fill="#f1c27d"/>
+    <path d="M35 125 Q70 90 105 125 L100 152 Q70 135 38 152 Z" fill="#3d2314"/>
+    <path d="M20 195 L8 260 M120 195 L132 260" stroke="#f1c27d" stroke-width="13" stroke-linecap="round"/>
+    <!-- Briefcase -->
+    <rect x="95" y="220" width="40" height="30" rx="4" fill="#2d3748"/>
+    <rect x="108" y="215" width="14" height="8" rx="2" fill="#2d3748"/>
+  </g>
+  <!-- Person 3 -->
+  <g transform="translate(780,150)">
+    <ellipse cx="55" cy="270" rx="42" ry="10" fill="#141c28"/>
+    <path d="M32 155 Q55 125 78 155 L82 240 Q55 255 28 240 Z" fill="#50c878"/>
+    <circle cx="55" cy="112" r="33" fill="#8d5524"/>
+    <path d="M26 98 Q55 72 84 98 L80 120 Q55 105 30 120 Z" fill="#1a1a2e"/>
+    <path d="M14 170 L4 225 M96 170 L106 225" stroke="#8d5524" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <!-- Floating elements -->
+  <rect x="100" y="200" width="50" height="35" rx="4" fill="#ffc800" opacity="0.9"/>
+  <text x="125" y="222" text-anchor="middle" font-size="10" fill="#1e2a3a" font-family="sans-serif" font-weight="bold">HIRE</text>
+  <circle cx="1050" cy="200" r="28" fill="#50c878" opacity="0.85"/>
+  <path d="M1038 200 L1048 210 L1064 192" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

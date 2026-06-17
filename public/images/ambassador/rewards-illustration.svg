@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none">
+  <!-- Confetti -->
+  <circle cx="60" cy="60" r="5" fill="#ffc800"/>
+  <circle cx="120" cy="40" r="4" fill="#e85d4a"/>
+  <circle cx="400" cy="50" r="5" fill="#7b68ee"/>
+  <circle cx="350" cy="80" r="4" fill="#50c878"/>
+  <rect x="200" y="30" width="8" height="8" rx="1" fill="#ffc800" transform="rotate(45 204 34)"/>
+  <rect x="280" y="55" width="6" height="6" rx="1" fill="#4a90d9" transform="rotate(-30 283 58)"/>
+  <circle cx="80" cy="120" r="3" fill="#50c878"/>
+  <circle cx="420" cy="100" r="4" fill="#ffc800"/>
+  <!-- Social icons floating -->
+  <circle cx="100" cy="180" r="18" fill="#fff" opacity="0.9"/>
+  <text x="100" y="186" text-anchor="middle" font-size="14" fill="#4267B2" font-family="sans-serif">f</text>
+  <circle cx="380" cy="160" r="16" fill="#fff" opacity="0.9"/>
+  <text x="380" y="166" text-anchor="middle" font-size="12" fill="#1DA1F2" font-family="sans-serif">5O</text>
+  <circle cx="420" cy="220" r="15" fill="#fff" opacity="0.9"/>
+  <text x="420" y="226" text-anchor="middle" font-size="11" fill="#E1306C" font-family="sans-serif">ig</text>
+  <!-- Trophy -->
+  <ellipse cx="240" cy="370" rx="90" ry="16" fill="#c9a227" opacity="0.3"/>
+  <path d="M170 200 L170 280 Q170 310 240 310 Q310 310 310 280 L310 200 Z" fill="#ffc800"/>
+  <path d="M170 200 L150 160 L190 160 Z" fill="#e6b400"/>
+  <path d="M310 200 L330 160 L270 160 Z" fill="#e6b400"/>
+  <rect x="210" y="310" width="60" height="30" rx="4" fill="#c9a227"/>
+  <rect x="195" y="340" width="90" height="18" rx="6" fill="#a8861e"/>
+  <ellipse cx="240" cy="200" rx="70" ry="12" fill="#ffe066"/>
+  <!-- Person on trophy -->
+  <circle cx="240" cy="130" r="28" fill="#c68642"/>
+  <path d="M215 118 Q240 95 265 118 L262 140 Q240 125 218 140 Z" fill="#3d2314"/>
+  <path d="M220 155 Q240 140 260 155 L258 175 Q240 165 222 175 Z" fill="#ffc800"/>
+  <path d="M228 175 L222 200 M252 175 L258 200" stroke="#1a1a2e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M215 165 L200 145 M265 165 L280 145" stroke="#c68642" stroke-width="8" stroke-linecap="round"/>
+  <!-- Arms raised -->
+  <path d="M210 160 L185 120 M270 160 L295 120" stroke="#c68642" stroke-width="10" stroke-linecap="round"/>
+</svg>

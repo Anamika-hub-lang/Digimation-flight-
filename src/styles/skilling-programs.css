@@ -1,0 +1,206 @@
+/* Our Skilling Programs — Figma cutout cards */
+.programs--skilling {
+  padding: 52px 0 60px;
+}
+
+.programs--skilling > .container {
+  width: min(1120px, 100% - 28px);
+}
+
+.programs--skilling .section-head h2 {
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  letter-spacing: -0.02em;
+}
+
+.programs--skilling .section-head p {
+  font-size: 0.92rem;
+  max-width: 560px;
+  margin-inline: auto;
+  line-height: 1.6;
+}
+
+.programs--skilling .carousel {
+  gap: 14px;
+  padding: 6px 0 10px;
+}
+
+/* Desktop: 4 compact cards, centered row */
+@media (min-width: 1080px) {
+  .programs--skilling .carousel {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 1040px;
+    margin-inline: auto;
+    overflow: visible;
+  }
+
+  .programs--skilling .carousel-wrap .carousel__progress {
+    display: none;
+  }
+
+  .programs--skilling .skilling-card {
+    flex: none;
+    width: 100%;
+    max-width: 248px;
+    margin-inline: auto;
+    min-width: 0;
+  }
+}
+
+.skilling-card {
+  flex: 0 0 228px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--white);
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: transform 0.28s, box-shadow 0.28s;
+}
+
+.skilling-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Photo area — full person visible, feet on yellow band */
+.skilling-card__visual {
+  height: 172px;
+  background: linear-gradient(180deg, #ffffff 0%, #fff9e6 55%, #ffcc00 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.skilling-card__person {
+  width: auto;
+  max-width: 100%;
+  height: 166px;
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.1));
+}
+
+.skilling-card__body {
+  padding: 11px 13px 13px;
+  background: var(--white);
+  text-align: left;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.skilling-card__cert {
+  font-size: 0.66rem;
+  color: #9a9a9a;
+  margin: 0 0 6px;
+  font-weight: 500;
+}
+
+.skilling-card__main {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  flex: 1;
+}
+
+.skilling-card__content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.skilling-card__content h3 {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--black);
+  margin: 0 0 7px;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.skilling-card__details {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.skilling-card__details li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  color: #6b6b6b;
+  font-weight: 500;
+}
+
+.skilling-card__details svg {
+  color: #888;
+  flex-shrink: 0;
+}
+
+.skilling-card__brand {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  min-width: 58px;
+  padding-left: 2px;
+}
+
+.skilling-card__brand img {
+  height: 30px;
+  width: auto;
+  max-width: 72px;
+  object-fit: contain;
+}
+
+.skilling-card__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 110px;
+  padding: 7px 14px;
+  margin-top: auto;
+  border-radius: var(--radius-pill);
+  background: #ece8f5;
+  color: var(--black);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.skilling-card__btn:hover {
+  background: #e0dced;
+}
+
+@media (max-width: 640px) {
+  .skilling-card {
+    flex: 0 0 212px;
+  }
+
+  .skilling-card__visual {
+    height: 158px;
+  }
+
+  .skilling-card__person {
+    height: 152px;
+  }
+}
